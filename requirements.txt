@@ -1,0 +1,7 @@
+pyodbc==5.2.0
+python-gnupg==0.5.4
+azure-identity==1.21.0
+azure-keyvault-keys==4.10.0
+azure-keyvault-secrets==4.9.0
+SQLAlchemy==2.0.40
+databricks-labs-dqx==0.13.0
